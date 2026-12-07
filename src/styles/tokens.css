@@ -1,0 +1,63 @@
+/*
+  Change --accent to recolor primary buttons and progress bars.
+  Default is deep green. Use #111827 for black.
+*/
+
+:root {
+  --bg: #ffffff;
+  --ink: #111827;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --accent: #14532d;
+  --on-accent: #ffffff;
+
+  --font-family: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 0.75rem;
+  --app-width: 28rem;
+
+  --space-page: 1.25rem;
+  --space-section: 1.5rem;
+  --space-touch: 2.75rem;
+  --space-icon: 1.5rem;
+  --space-bar: 0.25rem;
+  --space-tab: 7rem;
+
+  --size-xs: 0.75rem;
+  --size-sm: 0.875rem;
+  --size-base: 1rem;
+  --size-lg: 1.125rem;
+  --size-xl: 1.25rem;
+  --size-2xl: 1.5rem;
+  --size-money: 2rem;
+}
+
+@theme inline {
+  --color-canvas: var(--bg);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+
+  --font-sans: var(--font-family);
+
+  --radius-xl: var(--radius-card);
+  --container-md: var(--app-width);
+
+  --spacing-page: var(--space-page);
+  --spacing-section: var(--space-section);
+  --spacing-touch: var(--space-touch);
+  --spacing-icon: var(--space-icon);
+  --spacing-bar: var(--space-bar);
+  --spacing-tab: var(--space-tab);
+
+  --text-xs: var(--size-xs);
+  --text-sm: var(--size-sm);
+  --text-base: var(--size-base);
+  --text-lg: var(--size-lg);
+  --text-xl: var(--size-xl);
+  --text-2xl: var(--size-2xl);
+  --text-money: var(--size-money);
+  --text-money--line-height: 1.15;
+}
